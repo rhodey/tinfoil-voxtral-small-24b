@@ -1,0 +1,16 @@
+{
+  "name": "tinfoil-voxtral-small-24b",
+  "author": "rhodey",
+  "description": "tinfoil-voxtral-small-24b debug",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/rhodey/tinfoil-voxtral-small-24b.git"
+  },
+  "homepage": "https://github.com/rhodey/tinfoil-voxtral-small-24b",
+  "dependencies": {
+    "tinfoil": "^1.1.3"
+  }
+}
