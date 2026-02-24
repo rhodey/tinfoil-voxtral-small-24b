@@ -10,9 +10,9 @@ function onError(err) {
 
 async function main() {
   const two = process.argv.slice(2)[0] == '2'
-  const wav = two ? 'audio2.mp3' : 'audio.mp3'
-  console.log(wav)
-  const base64 = fs.readFileSync(wav).toString('base64')
+  const mp3 = two ? 'audio2.mp3' : 'audio.mp3'
+  console.log(mp3)
+  const base64 = fs.readFileSync(mp3).toString('base64')
   const history = [{
     role: 'user',
     content: [
